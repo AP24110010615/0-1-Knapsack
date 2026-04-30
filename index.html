@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lipstick Knapsack Visualizer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>💄 Backpack Optimization: Makeup Edition</h1>
+    
+    <div class="controls">
+      <div class="add-item-form">
+        <input type="text" id="itemName" placeholder="Item Name (e.g. Mascara)">
+        <input type="number" id="itemWeight" placeholder="Weight">
+        <input type="number" id="itemValue" placeholder="Value">
+        <button onclick="addNewItem()">➕ Add Item</button>
+      </div>
+      <hr>
+      <label>Backpack Capacity:</label>
+      <input type="number" id="capacity" value="10" />
+      <button onclick="solveKnapsack()" class="run-btn">🚀 Run Algorithm</button>
+    </div>
+
+    <!-- Formula Reference Section -->
+    <div id="formulaReference" class="formula-card">
+      <h3>🧮 DP Logic Reference</h3>
+      <p id="logicStep">Click "Run Algorithm" to see the math in action.</p>
+      <code id="mathDisplay">dp[i][w] = ?</code>
+    </div>
+
+    <div id="itemsSection"></div>
+    <div id="tableSection"></div>
+    <div id="resultSection"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
